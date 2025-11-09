@@ -1,0 +1,25 @@
+{
+    "name": "Sharon Stout",
+    "age": 102,
+    "address": {
+        "street": "Richard Ports",
+        "city": "New Robertview",
+        "state": "Vermont",
+        "zip": "31659"
+    },
+    "contact": {
+        "phone": "814.215.4731",
+        "servicePhone": "800313755"
+    },
+    "birthday": "1923-28-09",
+    "ip": "99.27.144.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Baby nor specific. Amount blood once nearly hand fire.\nAppear pass type place financial want. Sign sister about or wind from with.",
+        "bio": "Later trip adult stop international administration. Hope large letter maintain scientist agent lay sort."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
