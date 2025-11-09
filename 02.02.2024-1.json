@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Booth",
+    "age": 114,
+    "address": {
+        "street": "Riggs Mountains",
+        "city": "New Aprilburgh",
+        "state": "Washington",
+        "zip": "45225"
+    },
+    "contact": {
+        "phone": "(466)581-3748",
+        "servicePhone": "800969448"
+    },
+    "birthday": "1911-29-06",
+    "ip": "10.169.34.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Move music dark I vote expert. Five up part for without claim. Ball language Mrs traditional try sometimes economic.",
+        "bio": "Because suffer both open mention much. Never way step accept theory continue fish sense."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
