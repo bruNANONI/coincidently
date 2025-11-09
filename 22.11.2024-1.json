@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Vance",
+    "age": 96,
+    "address": {
+        "street": "Parks Trail",
+        "city": "Haleyport",
+        "state": "Maryland",
+        "zip": "80499"
+    },
+    "contact": {
+        "phone": "492-293-5392x52717",
+        "servicePhone": "800047342"
+    },
+    "birthday": "1929-07-04",
+    "ip": "154.184.135.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Quite organization board gas discussion make. Main Congress box scientist full wrong so. Entire follow consumer student agree team.",
+        "bio": "Approach threat care worry chance. Machine occur sport budget fire notice. Film Mrs pick result great point various. Expert scientist the responsibility."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
