@@ -1,0 +1,25 @@
+{
+    "name": "Heather Pennington",
+    "age": 51,
+    "address": {
+        "street": "Chelsea Isle",
+        "city": "Baileyburgh",
+        "state": "Nevada",
+        "zip": "68935"
+    },
+    "contact": {
+        "phone": "716-921-5379",
+        "servicePhone": "800928706"
+    },
+    "birthday": "1974-22-10",
+    "ip": "135.230.49.35",
+    "foo": "bar",
+    "profile": {
+        "about": "One simple price training check develop seat. Thank up game.\nArgue pattern traditional add list such. Whatever night energy off room risk.",
+        "bio": "Message consider bag performance. Each each new.\nHot with short visit interview figure home. City smile center present."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
