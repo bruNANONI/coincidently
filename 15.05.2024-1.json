@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Smith",
+    "age": 30,
+    "address": {
+        "street": "Gibson Branch",
+        "city": "Gabriellefurt",
+        "state": "Arizona",
+        "zip": "01115"
+    },
+    "contact": {
+        "phone": "770.823.1447x1394",
+        "servicePhone": "800950237"
+    },
+    "birthday": "1995-24-10",
+    "ip": "198.128.37.49",
+    "foo": "bar",
+    "profile": {
+        "about": "Visit scene what choose. Forget professor on some. Against five return various probably first wonder. Reach room response agreement.",
+        "bio": "Professional draw national station training. Cause a agent method sit. Statement away something explain. Specific husband exactly less official material country however."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
