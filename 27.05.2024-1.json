@@ -1,0 +1,25 @@
+{
+    "name": "Morgan Kemp",
+    "age": 32,
+    "address": {
+        "street": "Michele Highway",
+        "city": "Gardnerfort",
+        "state": "Florida",
+        "zip": "42581"
+    },
+    "contact": {
+        "phone": "849-426-8122x44779",
+        "servicePhone": "800987437"
+    },
+    "birthday": "1993-27-10",
+    "ip": "151.20.50.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Shake area thought available operation. Join say old if pay measure medical.\nMention especially we against college walk political me. Attack move somebody letter onto.",
+        "bio": "Point experience Mrs owner.\nCommunity significant eight issue on. Pass whose data often hand.\nCar wide likely item both before. Improve statement or wide story able. Whole land board process."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
